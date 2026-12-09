@@ -1,2 +1,101 @@
 
 /* Your CSS Code here. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #1f1f1f;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #f5c518;
+    font-size: 32px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #f5c518;
+}
+
+.movieContainer {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.movieContainer h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #f5c518;
+}
+
+/* Movie Poster */
+.moviePic {
+    height: 400px;
+    width: 270px;
+    opacity: 0.9;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    transition: 0.3s;
+}
+
+.moviePic:hover {
+    opacity: 1;
+    transform: scale(1.04);
+}
+
+/* Movie Description */
+.movieDetail {
+    position: relative;
+    top: 20px;
+    width: 60%;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #cccccc;
+    margin: 0 auto 40px;
+}
+
+.movieInfo {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+    color: #f5c518;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .movieDetail {
+        width: 90%;
+        font-size: 16px;
+    }
+
+    .moviePic {
+        width: 220px;
+        height: 330px;
+    }
+
+    nav a {
+        margin-left: 10px;
+    }
+}
